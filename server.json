@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.truongan17012019-hash/gglapi-mcp",
+  "name": "com.gglapi/mcp",
   "title": "GGL API",
-  "description": "115+ live MCP tools across 30+ platforms: TikTok, YouTube transcripts, Meta/Google/TikTok/Snapchat Ad Libraries, Instagram, Facebook, Shopify & Web-to-Markdown.",
+  "description": "115+ live MCP tools: TikTok, YouTube transcripts, Meta/Google/TikTok Ads, Shopify & Markdown.",
   "repository": {
     "url": "https://github.com/truongan17012019-hash/gglapi-mcp",
     "source": "github"
@@ -15,7 +15,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer scapi_YOUR_API_KEY (200 free never-expiring credits at https://gglapi.com/#signup)",
+          "description": "Bearer scapi_YOUR_API_KEY (200 free credits at https://gglapi.com/#signup)",
           "isRequired": true,
           "isSecret": true
         }
