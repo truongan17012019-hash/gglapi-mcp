@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gglapi"
+version = "1.0.0"
+description = "Official Python SDK for GGL API — Social Media, Ad Libraries, E-commerce & Web-to-Markdown Data API."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "GGL API", email = "support@gglapi.com" }]
+keywords = ["tiktok", "youtube-transcript", "meta-ads", "ad-library", "shopify", "amazon", "web-scraping", "mcp", "gglapi"]
+dependencies = ["httpx>=0.25.0"]
+
+[project.urls]
+Homepage = "https://gglapi.com"
+Documentation = "https://gglapi.com/developers"
+OpenAPI = "https://gglapi.com/spec.json"

@@ -1,0 +1,38 @@
+{
+  "name": "@gglapi/mcp",
+  "version": "1.0.0",
+  "description": "Official GGL API MCP Server — 115+ live tools for TikTok, YouTube transcripts, Meta/Google/TikTok/Snapchat Ad Libraries, Instagram, Facebook, Reddit, Amazon, Shopify, and Web-to-Markdown.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "gglapi-mcp": "./bin/gglapi-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "smithery.yaml",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "tiktok-api",
+    "youtube-transcript",
+    "meta-ad-library",
+    "ad-spy",
+    "shopify-scraper",
+    "web-to-markdown",
+    "ai-agents",
+    "gglapi"
+  ],
+  "homepage": "https://gglapi.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gglapi/gglapi-mcp"
+  }
+}

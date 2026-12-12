@@ -1,0 +1,19 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - gglApiKey
+    properties:
+      gglApiKey:
+        type: string
+        title: GGL API Key
+        description: "Your scapi_... key (claim 200 free never-expiring credits at https://gglapi.com/#signup)"
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "@gglapi/mcp"],
+      env: {
+        GGL_API_KEY: config.gglApiKey
+      }
+    })

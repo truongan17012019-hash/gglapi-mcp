@@ -1,0 +1,29 @@
+{
+  "name": "@gglapi/sdk",
+  "version": "1.0.0",
+  "description": "Official zero-dependency JavaScript/TypeScript SDK for GGL API — Social Media, Ad Libraries, E-commerce & Web-to-Markdown.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "gglapi",
+    "tiktok-api",
+    "youtube-transcript",
+    "meta-ads",
+    "shopify-api",
+    "amazon-api",
+    "web-to-markdown",
+    "ai-agents"
+  ],
+  "homepage": "https://gglapi.com/developers"
+}

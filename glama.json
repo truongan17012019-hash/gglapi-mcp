@@ -1,0 +1,14 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["gglapi"],
+  "name": "GGL API MCP Server",
+  "description": "115+ live MCP tools for TikTok, YouTube transcripts, Meta/Google/TikTok/Snapchat Ad Libraries, Instagram, Facebook, Reddit, Amazon, Shopify, GitHub, and Web-to-Markdown.",
+  "homepage": "https://gglapi.com/developers",
+  "remote": {
+    "transport": "streamable-http",
+    "url": "https://gglapi.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${GGL_API_KEY}"
+    }
+  }
+}
