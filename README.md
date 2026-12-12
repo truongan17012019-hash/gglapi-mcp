@@ -55,7 +55,7 @@ Zero dependencies — uses Node 18+ built-in `fetch`:
 Or run directly from this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gglapi-mcp.git
+git clone https://github.com/truongan17012019-hash/gglapi-mcp.git
 cd gglapi-mcp
 GGL_API_KEY=scapi_YOUR_API_KEY node bin/gglapi-mcp.js
 ```
@@ -67,7 +67,7 @@ GGL_API_KEY=scapi_YOUR_API_KEY node bin/gglapi-mcp.js
 ### Python SDK (`python/` — Sync & Async)
 
 ```bash
-pip install ./python
+pip install "git+https://github.com/truongan17012019-hash/gglapi-mcp.git#subdirectory=python"
 ```
 
 ```python
