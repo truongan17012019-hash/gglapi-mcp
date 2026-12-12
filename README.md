@@ -134,3 +134,9 @@ const md  = await api.scrapeMarkdown("https://example.com");
 - **Compare vs Apify**: https://gglapi.com/compare
 - **Global n8n Starter Pack**: https://gglapi.com/downloads/ggl-n8n-global-workflows.json
 - **Postman Collection**: https://gglapi.com/downloads/ggl-postman-collection.json
+
+## Try Online via Glama MCP Directory
+
+Browse the server's tools, check its quality score, or test live endpoints online using the [Glama MCP Inspector](https://glama.ai/mcp/inspector) on the [GGL API Glama MCP listing](https://glama.ai/mcp/servers/@truongan17012019-hash/gglapi-mcp):
+
+[![GGL API MCP server](https://glama.ai/mcp/servers/@truongan17012019-hash/gglapi-mcp/badge)](https://glama.ai/mcp/servers/@truongan17012019-hash/gglapi-mcp)
